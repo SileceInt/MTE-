@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="cards">
+        <a href="https://www.gov.br/trabalho-e-emprego/pt-br/boletim-boas-praticas/pdf/boletim-boas-praticas-dieese_01-equidade-racial-1.pdf/"
+            target="_blank" rel="noopener noreferrer" aria-label="Abrir PDF sobre Equidade Racial">
+            <img src="https://www.gov.br/trabalho-e-emprego/pt-br/boletim-boas-praticas/imagens/botoes-equidade-racial.png"
+                alt="Equidade Racial">
+        </a>
+
+        <a href="https://www.gov.br/trabalho-e-emprego/pt-br/boletim-boas-praticas/pdf/boletim-boas-praticas-dieese_02-crechev3.pdf/"
+            target="_blank" rel="noopener noreferrer" aria-label="Abrir PDF sobre Creches">
+            <img src="https://www.gov.br/trabalho-e-emprego/pt-br/boletim-boas-praticas/imagens/botoes-creches.png"
+                alt="Creches">
+        </a>
+
+        <a href="https://www.gov.br/trabalho-e-emprego/pt-br/boletim-boas-praticas/pdf/1806_boletim-boas-praticas-dieese_03v4jovens.pdf/"
+            target="_blank" rel="noopener noreferrer" aria-label="Abrir PDF sobre Jovens">
+            <img src="https://www.gov.br/trabalho-e-emprego/pt-br/boletim-boas-praticas/imagens/botoes-jovens-1.png"
+                alt="Jovens">
+        </a>
+
+        <a class="solo"
+            href="https://www.gov.br/trabalho-e-emprego/pt-br/boletim-boas-praticas/pdf/1806_boletim-boas-praticas-dieese_03v4jovens.pdf/"
+            target="_blank" rel="noopener noreferrer" aria-label="Abrir PDF sobre Jovens">
+            <img src="
+https://www.gov.br/trabalho-e-emprego/pt-br/boletim-boas-praticas/imagens/botoes-lgbtqasfrtgyhj-1.png/"
+                alt="lgbtqiapn+">
+        </a>
+    </div>
+
+
+</body>
+
+<style>
+    .cards {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+        margin: 0 auto;
+        padding: 20px 0;
+    }
+
+    .cards a {
+        width: 40%;
+        height: auto;
+        text-align: center;
+    }
+
+    .cards img {
+        width: 100%;
+        height: auto;
+        display: block;
+        margin: 0 auto;
+        transition: transform 0.4s ease, border-radius 0.4s ease;
+    }
+
+    .cards img:hover {
+        transform: scale(1.02);
+        border-radius: 15px;
+    }
+
+
+    @media screen and (max-width: 600px) {
+        .cards a {
+            flex-basis: 100%;
+        }
+    }
+</style>
+
+</html>
